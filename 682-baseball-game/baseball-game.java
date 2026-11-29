@@ -14,6 +14,7 @@ class Solution {
             else if(s.equals("D"))
             {
                 int n=st.pop();
+                // int n=st.peek();
                 int twice=2*n;
                 st.push(n);
                 st.push(twice);
