@@ -6,27 +6,22 @@
 
 class Solution {
     public long pickGifts(int[] gifts, int k) {
-        for(int j=1;j<=k;j++)
+        PriorityQueue<Integer> pq=new PriorityQueue<>(Collections.reverseOrder());
+        for(int i=0;i<gifts.length;i++)
         {
-            int max=gifts[0];
-            int index=0;
-            for(int i=0;i<gifts.length;i++)
-            {
-                if(max<gifts[i])
-                {
-                    max=gifts[i];
-                    index=i;
-                }
-            }
-            gifts[index]=(int)(Math.floor(Math.sqrt(max)));
+            pq.add(gifts[i]);
+        }
+        for(int i=1;i<=k;i++)
+        {
+            int temp=(int)Math.floor(Math.sqrt(pq.poll()));
+            pq.add(temp);
         }
         long sum=0;
-        for( int i=0;i<gifts.length;i++)
+        while(!pq.isEmpty())
         {
-            sum+=gifts[i];
+            sum+=pq.poll();
         }
         return sum;
-
         
     }
 }
