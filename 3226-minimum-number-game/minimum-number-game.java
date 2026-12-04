@@ -1,17 +1,21 @@
 class Solution {
     public int[] numberGame(int[] nums) {
-        int[] arr=new int[nums.length];
-        Arrays.sort(nums);
-        int x=0;
-        for(int i=0;i<nums.length;i+=2)
+        PriorityQueue<Integer> pq=new PriorityQueue<>();
+        int[] ans=new int[nums.length];
+        int index=0;
+        for(int i=0;i<nums.length;i++)
         {
-            arr[x]=nums[i+1];
-            arr[x+1]=nums[i];
-            x+=2;
+            pq.add(nums[i]);
+        }
+        while(!pq.isEmpty())
+        {
+            int temp1=pq.poll();
+            int temp2=pq.poll();
+            ans[index++]=temp2;
+            ans[index++]=temp1;
 
         }
-        return arr;
+        return ans;
 
-        
     }
 }
