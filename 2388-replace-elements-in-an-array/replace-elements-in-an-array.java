@@ -10,6 +10,7 @@ class Solution {
         {
             int idx=hm.get(operations[i][0]);
             nums[idx]=operations[i][1];
+            hm.remove(operations[i][0]);
             hm.put(operations[i][1],idx);
         }
         return nums;
