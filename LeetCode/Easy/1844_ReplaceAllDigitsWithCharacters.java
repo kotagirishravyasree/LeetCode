@@ -6,21 +6,13 @@
 
 class Solution {
     public String replaceDigits(String s) {
-        StringBuilder sb=new StringBuilder();
-        for(int i=0;i<s.length();i++)
+        StringBuilder sb=new StringBuilder(s);
+        for(int i=1;i<s.length();i=i+2)
         {
-            if(i%2!=0)
-            {
-                int num1=s.charAt(i-1);
-                int num2=s.charAt(i)-'0';
-                sb.append((char)(num1+num2));
-            }
-            else{
-                sb.append(s.charAt(i));
-            }
+            int num=s.charAt(i)-'0';
+            char ch=(char)(s.charAt(i-1)+num);
+            sb.setCharAt(i,ch); 
         }
         return sb.toString();
-        
-        
     }
 }
