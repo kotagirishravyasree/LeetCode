@@ -7,7 +7,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 
 | Platform | Total Solved | Easy | Medium | Hard | Basic/School | Rank / Score |
 | --- | --- | --- | --- | --- | --- | --- |
-| [LeetCode](https://leetcode.com/u/ShravyaSree_Kotagiri/) | 296 | 248 | 47 | 1 | - | #548,194 |
+| [LeetCode](https://leetcode.com/u/ShravyaSree_Kotagiri/) | 298 | 249 | 48 | 1 | - | #543,514 |
 | GeeksforGeeks | 118 | 43 | 12 | 1 | 62 | - |
-| **Total** | **414** | **291** | **59** | **2** | **62** | - |
+| **Total** | **416** | **292** | **60** | **2** | **62** | - |
 <!-- COMMITDSA_END -->
